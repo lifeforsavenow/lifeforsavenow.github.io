@@ -1,0 +1,15 @@
+{
+  "name": "Ζωντανή Καρδιά με Χέρια Δυνατά",
+  "short_name": "Ζωντανή Καρδιά",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#dc2626",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
